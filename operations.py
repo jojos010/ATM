@@ -1,3 +1,14 @@
+def login(usuario:str, contraseña:str):
+	if usuario == "jojos" and contraseña == "1234":
+		print(f"{"=:"*5} Acceso Concedido {"=:"*5}")
+		return False
+	else:
+		print(f"{"*"*10} Datos incorrectos {"*"*10}")
+		print(f"{"*"*10} Intente de nuevo {"*"*10}")
+		return True
+
+
+
 def mostrar_saldo(saldo:float):
 	print("\n")
 	print(f"{"="*5} Tu saldo actual es: {saldo} {"="*5}")
