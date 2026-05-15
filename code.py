@@ -10,13 +10,18 @@ saldo_inicial = 0
 print(f"{"="*10}CAJERO AUTOMÁTICO{"="*10}")
 activo_login = True
 while activo_login:
+	user = input("Ingrese su usuario: ")
+	passwrd = input("Ingrese su contraseña: ")
+	activo_login = login(user, passwrd)
+activo_saldo = True
+while activo_saldo:
 	try:
 		print("\nIngrese el saldo inicial: ")
 		saldo_inicial = float(input())
 		if saldo_inicial < 0:
 			print(f"{"*"*10} Ingrese un numero mayor a cero {"*"*10}")
 		else:
-			activo_login = False
+			activo_saldo = False
 	except ValueError:
 		print(f"{"*"*10} Ingrese un valor correcto {"*"*10}")
 activo = True
